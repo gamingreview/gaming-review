@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skanda's Gaming Reviews</title>
+
+  <style>
+    body {
+      font-family: Comic Sans MS, Helvetica, sans-serif;
+      margin: 0;
+      background: #0f1220;
+      color: #f2f2f2;
+    }
+    header {
+      background: linear-gradient(135deg, #6a5cff, #00d4ff);
+      padding: 24px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #181c3a;
+      padding: 12px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 24px;
+    }
+    .review {
+      background: #181c3a;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+    }
+    .rating {
+      color: #ffd700;
+      font-size: 1.1rem;
+    }
+    button {
+      background: #6a5cff;
+      border: none;
+      color: white;
+      padding: 10px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background: #5848e5;
+    }
+    footer {
+      text-align: center;
+      padding: 16px;
+      background: #0b0e1a;
+      opacity: 0.8;
+    }
+    img {
+      max-width: 200px;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🎮 Skanda's Gaming Reviews</h1>
+  <p>Honest reviews, ratings, and opinions on my favorite games</p>
+</header>
+
+<nav>
+  <a href="#reviews">Reviews</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<section id="reviews">
+  <h1>Latest Reviews</h1>
+
+  <div class="review">
+    <h2>Minecraft</h2>
+    <div class="rating">★★★★☆ (4/5)</div>
+    <p>
+      Minecraft is an amazing sandbox game with endless creativity.
+      I prefer Creative mode because it focuses more on imagination than survival skill.
+    </p>
+    <button onclick="alert('Thanks for reading the Minecraft review!')">Like</button>
+  </div>
+
+  <div class="review">
+    <h2>Fortnite</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/en/0/07/FortniteBR.jpg" alt="Fortnite Cover">
+    <div class="rating">★★★★★ (5/5)</div>
+    <p>
+      Fortnite has fun gameplay, constant updates, and creative modes.
+      Zero Build and creator-made games make it extremely enjoyable.
+    </p>
+    <button onclick="alert('Thanks for reading the Fortnite review!')">Like</button>
+  </div>
+
+  <div class="review">
+    <h2>The Battle of Polytopia</h2>
+    <div class="rating">★★★★★ (5/5)</div>
+    <p>
+      A strategic turn-based game with unique tribes and deep gameplay.
+      Even the free tribes make this game a must-play.
+    </p>
+    <button onclick="alert('Thanks for reading the Polytopia review!')">Like</button>
+  </div>
+</section>
+
+<section id="about">
+  <h1>About Me</h1>
+  <p>
+    Hi! I'm Skanda. I love gaming and sharing honest reviews
+    to help others decide what to play.
+  </p>
+</section>
+
+<section id="contact">
+  <h1>Contact</h1>
+  <p>Email: <b>gamingreviews@email.com</b></p>
+</section>
+
+</div>
+
+<footer>
+  <p>© 2026 Skanda's Gaming Reviews</p>
+</footer>
+
+</body>
+</html>
